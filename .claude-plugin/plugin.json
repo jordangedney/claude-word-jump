@@ -1,0 +1,5 @@
+{
+  "name": "word-jump",
+  "version": "0.1.0",
+  "description": "Avy-style word jump in the prompt box: shift+escape (or ctrl+x j) labels every word of the draft, typing a label moves the cursor there."
+}
